@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+venv/
+.env
+sessions.db
+uploads/
+
+# Node
+node_modules/
+dist/
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+
+# Tests / temp
+.pytest_cache/
+.coverage
+htmlcov/
+*.log
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
